@@ -1,5 +1,7 @@
 # Todo TDD
 
+[![CI](https://github.com/Eoka-rust/todo-tdd/actions/workflows/ci.yml/badge.svg)](https://github.com/Eoka-rust/todo-tdd/actions/workflows/ci.yml)
+
 Учебный портфолио-кейс: модуль управления задачами, спроектированный по TDD, с полным покрытием тестами на Jest.
 
 ![Coverage](docs/coverage.jpg)
