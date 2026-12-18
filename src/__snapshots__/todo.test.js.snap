@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`summarizeTasks снимок сводки для смешанного списка задач 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Написать код",
+    "Написать тесты",
+    "Сделать рефакторинг",
+  ],
+  "total": 3,
+}
+`;
